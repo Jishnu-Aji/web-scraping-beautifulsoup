@@ -1,34 +1,44 @@
 # Web Scraping Using BeautifulSoup
 
-## Project Title
-Scrape Data from a Website Using BeautifulSoup
+## Project Overview
+
+This project demonstrates the fundamentals of web scraping using Python and BeautifulSoup. The scraper extracts quotes and author names from a website and displays the collected data in a structured format.
 
 ## Objective
-The objective of this project is to learn the basics of web scraping using Python and BeautifulSoup. The program extracts quotes and author names from a website and displays the collected information.
+
+- Learn the basics of web scraping
+- Send HTTP requests using Python
+- Parse HTML content using BeautifulSoup
+- Extract structured information from a website
+- Display scraped data in a readable format
 
 ## Website Scraped
+
 https://quotes.toscrape.com/
 
-## Tools and Technologies Used
-- Python 3
-- Requests
-- BeautifulSoup4
-- VS Code
+## Technologies Used
 
-## Libraries Required
+- Python 3
+- Requests Library
+- BeautifulSoup4
+- Antigravity IDE
+- Git & GitHub
+
+## Required Libraries
 
 ```bash
 pip install requests beautifulsoup4
 ```
 
-## Project Description
+## Project Files
 
-This project sends an HTTP request to the website and retrieves its HTML content. BeautifulSoup is used to parse the HTML and extract:
-
-- Quote Text
-- Author Name
-
-The extracted data is displayed in the terminal.
+```text
+web-scraping-beautifulsoup/
+│
+├── web_scraping.py
+├── README.md
+└── output_screenshot.png
+```
 
 ## Python Code
 
@@ -55,11 +65,24 @@ for quote in quotes:
     print("-" * 50)
 ```
 
+## How the Program Works
+
+1. Sends a request to the target website.
+2. Retrieves the HTML source code.
+3. Parses the HTML using BeautifulSoup.
+4. Finds all quote containers on the page.
+5. Extracts quote text and author names.
+6. Displays the extracted information in the terminal.
+
 ## How to Run
 
-1. Install the required libraries.
-2. Save the code as `web_scraping.py`.
-3. Run:
+### Step 1: Install Dependencies
+
+```bash
+pip install requests beautifulsoup4
+```
+
+### Step 2: Run the Program
 
 ```bash
 python web_scraping.py
@@ -79,18 +102,14 @@ Author: J.K. Rowling
 
 ## Learning Outcomes
 
-- Learned web scraping basics
-- Used Requests to fetch web pages
-- Parsed HTML with BeautifulSoup
-- Extracted structured data from websites
-- Displayed scraped data using Python
+- Basics of web scraping using Python
+- Working with the Requests library
+- Parsing HTML documents using BeautifulSoup
+- Extracting specific data from web pages
+- Displaying structured output in Python
+- Using Git and GitHub for project management
 
-## Project Structure
+## Output Screenshot
 
-```text
-web-scrapping/
-│
-├── web_scraping.py
-├── README.md
-└── output_screenshot.png
-```
+The repository includes an output screenshot showing the successful execution of the scraper and the extracted quotes.
+
